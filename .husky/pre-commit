@@ -1,0 +1,9 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+# Run only fast checks
+npm run type-check
+npm run format:write
+
+# Run Jest tests
+npm run test
