@@ -35,7 +35,7 @@
     "@ducanh2912/next-pwa": "^10.2.9",
     "@e2b/code-interpreter": "^1.2.0-beta.1",
     "@headlessui/react": "^2.2.0",
-    "@hookform/resolvers": "^5.0.0",
+    "@hookform/resolvers": "^5.1.1",
     "@langchain/community": "^0.3.37",
     "@marsidev/react-turnstile": "^1.1.0",
     "@mendable/firecrawl-js": "^1.21.0",
